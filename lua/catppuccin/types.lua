@@ -143,6 +143,7 @@
 -- `coc.nvim` links to `lsp_styles` highlight groups, so you can use
 -- `lsp_styles.virtual_text` and `lsp_styles.underlines` to style diagnostics.
 ---@field coc_nvim boolean?
+---@field codediff boolean?
 ---@field colorful_winsep CtpIntegrationColorfulWinsep | boolean?
 ---@field copilot_vim boolean?
 -- ```lua
