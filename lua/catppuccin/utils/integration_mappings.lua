@@ -10,6 +10,7 @@ local M = {
 	["blink.pairs"] = "blink_pairs",
 	["buffon.nvim"] = "buffon",
 	["coc.nvim"] = "coc_nvim",
+	["codediff.nvim"] = "codediff",
 	["colorful-winsep.nvim"] = "colorful_winsep",
 	["copilot.vim"] = "copilot_vim",
 	["dashboard-nvim"] = "dashboard",

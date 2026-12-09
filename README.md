@@ -637,6 +637,23 @@ lsp_styles = {
 </tr>
 <!-- coc.nvim -->
 
+<!-- codediff.nvim -->
+<tr>
+<td>
+
+<a href="https://github.com/esmuellert/codediff.nvim">codediff.nvim</a>
+
+</td>
+<td>
+
+```lua
+codediff = false
+```
+
+</td>
+</tr>
+<!-- codediff.nvim -->
+
 <!-- colorful-winsep.nvim -->
 <tr>
 <td>
