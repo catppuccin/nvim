@@ -650,22 +650,6 @@ lsp_styles = {
 codediff = false
 ```
 
-<details> <summary>Character-level highlights</summary>
-<!-- this workaround will no longer be necessary once esmuellert/codediff#619 is merged. -->
-
-The following configuration options are required for correct character-level highlights:
-
-```lua
-require("codediff").setup {
-    highlights = {
-        char_insert = "CatppuccinCodeDiffCharInsert",
-        char_delete = "CatppuccinCodeDiffCharDelete",
-    },
-}
-```
-
-</details>
-
 </td>
 </tr>
 <!-- codediff.nvim -->

@@ -4,8 +4,8 @@ M.url = "https://github.com/esmuellert/codediff.nvim"
 
 function M.get()
 	return {
-		CatppuccinCodeDiffCharInsert = { bg = U.darken(C.green, 0.36, C.base) },
-		CatppuccinCodeDiffCharDelete = { bg = U.darken(C.red, 0.36, C.base) },
+		CodeDiffCharInsert = { bg = U.darken(C.green, 0.36, C.base) },
+		CodeDiffCharDelete = { bg = U.darken(C.red, 0.36, C.base) },
 
 		CodeDiffGutterInsertNumber = { fg = C.green },
 		CodeDiffGutterDeleteNumber = { fg = C.red },
