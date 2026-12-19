@@ -248,11 +248,6 @@ If you want to stay on nvim 0.7, pin catppuccin tag to v0.2.4 and nvim-treesitte
 	colors["@text.note"] = colors["@comment.note"]
 	colors["@text.danger"] = colors["@comment.error"]
 
-	-- @text.uri is now
-	-- > @markup.link.url in markup links
-	-- > @string.special.url outside of markup
-	colors["@text.uri"] = colors["@markup.link.uri"]
-
 	colors["@method"] = colors["@function.method"]
 	colors["@method.call"] = colors["@function.method.call"]
 
@@ -270,8 +265,6 @@ If you want to stay on nvim 0.7, pin catppuccin tag to v0.2.4 and nvim-treesitte
 	colors["@repeat"] = colors["@keyword.repeat"]
 
 	colors["@symbol.ruby"] = colors["@string.special.symbol.ruby"]
-
-	colors["@variable.member.yaml"] = colors["@field.yaml"]
 
 	colors["@text.title.1.markdown"] = colors["@markup.heading.1.markdown"]
 	colors["@text.title.2.markdown"] = colors["@markup.heading.2.markdown"]
