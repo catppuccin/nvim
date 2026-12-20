@@ -96,7 +96,7 @@ If you want to stay on nvim 0.7, pin catppuccin tag to v0.2.4 and nvim-treesitte
 
 		["@comment.error"] = { fg = C.base, bg = C.red },
 		["@comment.warning"] = { fg = C.base, bg = C.yellow },
-		["@comment.hint"] = { fg = C.base, bg = C.blue },
+		["@comment.hint"] = { fg = C.base, bg = C.teal },
 		["@comment.todo"] = { fg = C.base, bg = C.flamingo },
 		["@comment.note"] = { fg = C.base, bg = C.rosewater },
 
@@ -239,8 +239,6 @@ If you want to stay on nvim 0.7, pin catppuccin tag to v0.2.4 and nvim-treesitte
 
 	colors["@text.todo.checked"] = colors["@markup.list.checked"]
 	colors["@text.todo.unchecked"] = colors["@markup.list.unchecked"]
-
-	colors["@comment.note"] = colors["@comment.hint"]
 
 	-- @text.todo is now for todo comments, not todo notes like in markdown
 	colors["@text.todo"] = colors["@comment.todo"]
